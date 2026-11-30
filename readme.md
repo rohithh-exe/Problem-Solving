@@ -18,30 +18,88 @@ My goal is to develop the ability to **understand unfamiliar problems, design al
 
 | Metric | Current Statistics |
 |---|---|
-| 🧩 Problems Solved | **20** |
-| 📤 Total Submissions | **23** |
-| ✅ Acceptance Rate | **91.3%** |
-| 📈 Beats | **29.6%** |
-| 🐍 Primary Language | Python |
+| 🧩 Problems Solved | **30** |
+| 📤 Total Submissions | **33** |
+| ✅ Acceptance Rate | **93.9%** |
+| 📈 Beats | **44.7%** |
+| 📅 Active Days | **6** |
+| 🔥 Maximum Streak | **6 days** |
+| 🐍 Primary Language | Python 3 |
 
 ### Difficulty Distribution
 
 | Difficulty | Solved |
 |---|---|
-| 🟢 Easy | 20 |
+| 🟢 Easy | **30** |
 | 🟡 Medium | 0 |
 | 🔴 Hard | 0 |
-| **Total** | **20** |
+| **Total** | **30** |
 
 ### Topics Practiced
 
 My LeetCode activity includes problems tagged with:
 
-`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Counting Sort` · `Bit Manipulation` · `Hash Table` · `Greedy` · `Heap (Priority Queue)`
+`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Counting Sort` · `Bit Manipulation` · `Hash Table` · `Greedy` · `Heap (Priority Queue)` · `Two Pointers`
 
-These tags reflect the topics represented in my LeetCode statistics, not necessarily mastery of every topic.
+These tags reflect the topics represented in my LeetCode activity, not necessarily mastery of every topic.
 
-*Statistics recorded on November 28, 2026. They will be updated as I solve more problems.*
+### 📚 Topic-Wise Progress
+
+The following table summarizes the main LeetCode topics represented in my completed problems.
+
+| Topic | Problems Practiced | Count |
+|---|---|---:|
+| Arrays | 1480, 1672, 1431, 1512, 1295, 1365, 1920, 1470, 1773, 1299, 217, 1732, 896, 414, 1464, 485, 283, 26, 27, 88, 2114, 1528 | 22 |
+| Strings | 2011, 412, 1773, 344, 125, 557, 2114, 1528 | 8 |
+| Two Pointers | 283, 26, 27, 88, 344, 125, 557 | 7 |
+| Math | 412, 1342, 1323, 9, 1295 | 5 |
+| Sorting | 1365, 414, 1464, 88 | 4 |
+| Simulation | 2011, 412, 1920 | 3 |
+| Prefix Sum | 1480, 1732 | 2 |
+| Counting | 1512, 1365 | 2 |
+| Matrix | 1672 | 1 |
+| Hash Table | 217 | 1 |
+| Greedy | 1323 | 1 |
+| Bit Manipulation | 1342 | 1 |
+
+*Problems may appear under multiple topics. These counts represent problem classifications rather than independent mastery of each technique.*
+
+### 🧠 Concepts Practiced
+
+**Programming Fundamentals**
+- Variables, loops, and conditional statements
+- Functions and return values
+- Nested loops
+- Boolean expressions
+- List indexing and iteration
+
+**Array Manipulation**
+- Array traversal
+- Finding maximum and minimum values
+- Counting occurrences
+- Updating array elements
+- Array rearrangement
+- In-place modification
+- Working with sorted arrays
+
+**String Manipulation**
+- String indexing and slicing
+- String reversal
+- Character comparisons
+- String immutability
+- String-to-list conversion
+- Using `split()`, `join()`, `lower()`, `isalnum()`, and `count()`
+
+**Algorithmic Techniques**
+- Brute-force approaches
+- Prefix sums
+- Two-pointer techniques
+- Counting and frequency tracking
+- Basic sorting
+- Mathematical digit manipulation
+- Time and auxiliary space analysis
+
+*Statistics recorded on December 1, 2026. They will be updated as I solve more problems.*
 
 ---
 
@@ -53,9 +111,9 @@ I follow a topic-by-topic approach to build a strong foundation before progressi
 |---|---|
 | Programming Fundamentals | 🔄 Ongoing |
 | Arrays | 🔄 In Progress |
-| Strings | ⏳ Planned |
-| Hashing | ⏳ Planned |
-| Two Pointers | ⏳ Planned |
+| Strings | 🔄 In Progress |
+| Hashing | ⏳ Planned for Deeper Practice |
+| Two Pointers | 🔄 Learning and Practicing |
 | Binary Search | ⏳ Planned |
 | Linked Lists | ⏳ Planned |
 | Stacks and Queues | ⏳ Planned |
@@ -63,7 +121,7 @@ I follow a topic-by-topic approach to build a strong foundation before progressi
 | Trees and Graphs | ⏳ Future Goal |
 | Dynamic Programming | ⏳ Future Goal |
 
-**Current Focus:** Strengthening array fundamentals, logical reasoning, independent implementation, debugging, and optimization.
+**Current Focus:** Strengthening array and string fundamentals, practicing two-pointer techniques, improving logical reasoning, independent implementation, debugging, and optimization.
 
 ---
 
@@ -91,6 +149,16 @@ I follow a topic-by-topic approach to build a strong foundation before progressi
 | 18 | [896. Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Comparisons |
 | 19 | [414. Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Sorting |
 | 20 | [1464. Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Sorting and Optimization |
+| 21 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array Traversal, Counting |
+| 22 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers, In-Place Modification |
+| 23 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers, Sorted Arrays |
+| 24 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers, Array Modification |
+| 25 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays, Sorting |
+| 26 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String Reversal |
+| 27 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | String Filtering, Palindrome Checking |
+| 28 | [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String Splitting, Reversal |
+| 29 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Strings, Counting, Optimization |
+| 30 | [1528. Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | Array Indexing, String Rearrangement |
 
 ---
 
@@ -153,6 +221,26 @@ Problem-Solving/
 │   ├── solution.py
 │   └── README.md
 │
+├── LeetCode-283/
+│   ├── solution.py
+│   └── README.md
+│
+├── LeetCode-344/
+│   ├── solution.py
+│   └── README.md
+│
+├── LeetCode-125/
+│   ├── solution.py
+│   └── README.md
+│
+├── LeetCode-2114/
+│   ├── solution.py
+│   └── README.md
+│
+├── LeetCode-1528/
+│   ├── solution.py
+│   └── README.md
+│
 └── ...
 ```
 
@@ -177,6 +265,7 @@ Problem-Solving/
 |---|---|
 | First 10 Problems | ✅ Completed |
 | First 20 Problems | ✅ Completed |
+| First 30 Problems | ✅ Completed |
 | 50 Problems | ⏳ Upcoming |
 | 100 Problems | ⏳ Future Goal |
 | First Medium Problem | ⏳ Upcoming |
@@ -188,10 +277,13 @@ Problem-Solving/
 
 - [x] Solve my first 10 LeetCode problems
 - [x] Reach 20 solved problems
+- [x] Reach 30 solved problems
 - [ ] Strengthen array problem-solving fundamentals
 - [ ] Improve independent algorithm implementation
 - [ ] Become more confident with time and space complexity
 - [ ] Learn common problem-solving patterns
+- [ ] Build confidence with two-pointer techniques
+- [ ] Strengthen string manipulation skills
 - [ ] Begin solving Medium-level problems
 - [ ] Reach 50 LeetCode problems
 - [ ] Build a strong foundation for coding interviews
