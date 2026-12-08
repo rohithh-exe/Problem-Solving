@@ -1,14 +1,16 @@
 # 🚀 Problem Solving Journey
 
-### Building strong programming fundamentals, one problem at a time.
+### Building strong algorithmic thinking, one problem at a time.
 
 Welcome to my problem-solving repository!
 
-I'm a **second-year Computer Science and Engineering student**, currently strengthening my programming fundamentals, logical thinking, and Data Structures and Algorithms (DSA) skills.
+I'm a **second-year Computer Science and Engineering student at KGISL Institute of Technology**, with interests in Cybersecurity, Artificial Intelligence, and Software Development.
 
-This repository documents my LeetCode journey using **Python**, including solutions, approaches, complexity analysis, debugging experiences, and optimizations.
+This repository documents my journey through programming fundamentals, logical reasoning, and Data Structures and Algorithms (DSA) using **Python**. It contains solutions, algorithm explanations, dry runs, complexity analysis, debugging notes, and optimizations.
 
-My goal is to develop the ability to **understand unfamiliar problems, design algorithms independently, and implement efficient solutions**.
+My goal is to understand unfamiliar problems, design algorithms independently, and translate logical reasoning into efficient working code.
+
+**I focus on understanding patterns rather than memorizing solutions.**
 
 ---
 
@@ -18,181 +20,271 @@ My goal is to develop the ability to **understand unfamiliar problems, design al
 
 | Metric | Current Statistics |
 |---|---|
-| 🧩 Problems Solved | **30** |
-| 📤 Total Submissions | **33** |
-| ✅ Acceptance Rate | **93.9%** |
-| 📈 Beats | **44.7%** |
-| 📅 Active Days | **6** |
-| 🔥 Maximum Streak | **6 days** |
+| 🧩 Problems Solved | **41** |
 | 🐍 Primary Language | Python 3 |
+| 📚 Current Major Topic | Arrays |
+| 🎯 Current Subtopic | Maximum and Minimum Tracking |
+| 🟢 Current Difficulty | Easy |
+| Learning Approach | Topic-wise and pattern-based |
+| Last Updated | December 8, 2026 |
 
 ### Difficulty Distribution
 
 | Difficulty | Solved |
-|---|---|
-| 🟢 Easy | **30** |
+|---|---:|
+| 🟢 Easy | 41 |
 | 🟡 Medium | 0 |
 | 🔴 Hard | 0 |
-| **Total** | **30** |
+| **Total** | **41** |
 
 ### Topics Practiced
 
-My LeetCode activity includes problems tagged with:
-
-`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Counting Sort` · `Bit Manipulation` · `Hash Table` · `Greedy` · `Heap (Priority Queue)` · `Two Pointers`
-
-These tags reflect the topics represented in my LeetCode activity, not necessarily mastery of every topic.
+`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Hash Table` · `Two Pointers` · `Value Tracking`
 
 ### 📚 Topic-Wise Progress
 
-The following table summarizes the main LeetCode topics represented in my completed problems.
+| Concept | Representative Problems |
+|---|---|
+| Array Traversal and Construction | 1480, 1920, 1470, 1929, 485 |
+| Maximum and Minimum Tracking | 1431, 1299, 414, 1464, 747, 2239, 1913, 2016, 121, 1848, 2099, 2974 |
+| Strings | 2011, 1773, 344, 125, 557, 2114, 1528, 1108, 1768 |
+| Two Pointers | 283, 26, 27, 88, 344, 125 |
+| Math and Digit Manipulation | 412, 1342, 1323, 9, 1295 |
+| Sorting and Selection | 1365, 414, 1464, 88, 747, 1913, 2099, 2974 |
+| Prefix Sum | 1480, 1732 |
+| Counting and Hashing | 1512, 1365, 217, 2099 |
+| Matrix and 2D Arrays | 1672 |
+| Simulation | 2011, 2974 |
 
-| Topic | Problems Practiced | Count |
-|---|---|---:|
-| Arrays | 1480, 1672, 1431, 1512, 1295, 1365, 1920, 1470, 1773, 1299, 217, 1732, 896, 414, 1464, 485, 283, 26, 27, 88, 2114, 1528 | 22 |
-| Strings | 2011, 412, 1773, 344, 125, 557, 2114, 1528 | 8 |
-| Two Pointers | 283, 26, 27, 88, 344, 125, 557 | 7 |
-| Math | 412, 1342, 1323, 9, 1295 | 5 |
-| Sorting | 1365, 414, 1464, 88 | 4 |
-| Simulation | 2011, 412, 1920 | 3 |
-| Prefix Sum | 1480, 1732 | 2 |
-| Counting | 1512, 1365 | 2 |
-| Matrix | 1672 | 1 |
-| Hash Table | 217 | 1 |
-| Greedy | 1323 | 1 |
-| Bit Manipulation | 1342 | 1 |
-
-*Problems may appear under multiple topics. These counts represent problem classifications rather than independent mastery of each technique.*
+*Problems may appear under multiple concepts. These are representative techniques practiced, not claims of mastery or official tag counts.*
 
 ### 🧠 Concepts Practiced
 
 **Programming Fundamentals**
-- Variables, loops, and conditional statements
-- Functions and return values
-- Nested loops
-- Boolean expressions
-- List indexing and iteration
 
-**Array Manipulation**
-- Array traversal
-- Finding maximum and minimum values
-- Counting occurrences
-- Updating array elements
-- Array rearrangement
-- In-place modification
-- Working with sorted arrays
+- Variables, data types, loops, conditional statements, and functions
+- Nested loops, Boolean expressions, mathematical operators, and return values
+- List indexing, iteration, and boundary conditions
 
-**String Manipulation**
-- String indexing and slicing
-- String reversal
-- Character comparisons
-- String immutability
-- String-to-list conversion
+**Arrays and Lists**
+
+- Linear traversal, array construction, and rearrangement
+- Maximum and minimum tracking, running values, and conditional updates
+- Counting occurrences, searching, and in-place modification
+- Preserving original order, adjacent pair swapping, and duplicate handling
+
+**Strings**
+
+- Character traversal, indexing, slicing, reversal, and replacement
+- Filtering, concatenation, reconstruction, and palindrome checking
 - Using `split()`, `join()`, `lower()`, `isalnum()`, and `count()`
 
-**Algorithmic Techniques**
-- Brute-force approaches
-- Prefix sums
-- Two-pointer techniques
-- Counting and frequency tracking
-- Basic sorting
-- Mathematical digit manipulation
-- Time and auxiliary space analysis
+**Dictionaries and Sets**
 
-*Statistics recorded on December 1, 2026. They will be updated as I solve more problems.*
+- Key-value pairs, membership checking, and frequency counting
+- Increasing and decreasing occurrence counts
+- Average constant-time lookups and short-circuit evaluation
+- Set-based duplicate detection
+
+**Algorithmic Techniques**
+
+- Brute force, sorting, two pointers, and prefix sums
+- Running minimum and maximum, frequency-based reconstruction, and simulation
+- Early termination and mathematical digit manipulation
+
+**Complexity Analysis**
+
+- O(1), O(log n), O(n), O(n log n), and O(n²)
+- Time and auxiliary space analysis
+- Consecutive versus nested loops and the cost of Python built-in operations
 
 ---
 
 ## 🎯 Learning Roadmap
 
-I follow a topic-by-topic approach to build a strong foundation before progressing to advanced concepts.
+I follow a structured, topic-by-topic approach, prioritizing depth before breadth. Within each subtopic, I practice Easy problems before progressing to Medium. After covering the foundational patterns of a major topic, I work on Hard and mixed-pattern problems before advancing.
 
-| Topic | Status |
+```text
+Major Topic
+    ├── Subtopic 1: Easy → Medium
+    ├── Subtopic 2: Easy → Medium
+    ├── Remaining Patterns: Easy → Medium
+    ├── Hard and Mixed-Pattern Problems
+    └── Next Major Topic
+```
+
+### Phase 1 — Arrays
+
+| Subtopic | Learning Status |
 |---|---|
-| Programming Fundamentals | 🔄 Ongoing |
-| Arrays | 🔄 In Progress |
-| Strings | 🔄 In Progress |
-| Hashing | ⏳ Planned for Deeper Practice |
-| Two Pointers | 🔄 Learning and Practicing |
-| Binary Search | ⏳ Planned |
-| Linked Lists | ⏳ Planned |
-| Stacks and Queues | ⏳ Planned |
-| Recursion | ⏳ Planned |
-| Trees and Graphs | ⏳ Future Goal |
-| Dynamic Programming | ⏳ Future Goal |
+| Array Traversal and Indexing | Practiced |
+| Counting and Accumulation | Practiced |
+| Maximum and Minimum Tracking | 🔄 Current Focus |
+| Array Manipulation and Rearrangement | Practiced |
+| Searching and Index-Based Reasoning | Practiced |
+| Sorting and Order-Based Reasoning | Practiced |
+| Frequency Counting and Hashing | Fundamentals Practiced |
+| Two Pointers | Fundamentals Practiced |
+| Prefix and Suffix Calculations | Fundamentals Practiced |
+| Subarrays | Planned |
+| Sliding Window | Planned |
+| Binary Search | Planned |
+| Matrices and 2D Arrays | Fundamentals Practiced |
+| Intervals | Planned |
+| Kadane's Algorithm | Planned |
+| Greedy Array Patterns | Planned |
+| Advanced and Mixed Array Problems | Planned |
 
-**Current Focus:** Strengthening array and string fundamentals, practicing two-pointer techniques, improving logical reasoning, independent implementation, debugging, and optimization.
+### Overall DSA Roadmap
+
+| Major Topic | Status |
+|---|---|
+| Programming Fundamentals | Ongoing |
+| Arrays | 🔄 In Progress |
+| Strings | Fundamentals Practiced |
+| Hashing | Fundamentals Practiced |
+| Linked Lists | Planned |
+| Stacks and Queues | Planned |
+| Recursion | Planned |
+| Backtracking | Planned |
+| Heaps and Priority Queues | Planned |
+| Trees | Planned |
+| Graphs | Planned |
+| Greedy Algorithms | Planned |
+| Dynamic Programming | Planned |
+| Advanced Data Structures | Future Learning |
+
+### Current Focus — Maximum and Minimum Tracking
+
+- Tracking extreme values during traversal and maintaining their original positions.
+- Finding maximum differences and calculating running minimums and maximums.
+- Handling conditional distances, ties, duplicate elements, and edge cases.
+- Selecting multiple maximum elements while preserving relative order.
+- Replacing unnecessary sorting with linear traversal where appropriate.
+- Using dictionaries to optimize repeated membership operations.
+- Improving independent algorithm design, implementation, and debugging.
+
+Supporting concepts are introduced when needed while maintaining focus on the current subtopic.
 
 ---
 
 ## 🧩 Problems Solved
 
-| # | LeetCode Problem | Difficulty | Concept |
-|---|---|---|---|
-| 1 | [1480. Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum |
-| 2 | [1672. Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | 2D Arrays |
-| 3 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Simulation |
-| 4 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Conditions |
-| 5 | [1342. Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Loops |
-| 6 | [1323. Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | Digit Manipulation |
-| 7 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math |
-| 8 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Arrays |
-| 9 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Nested Loops |
-| 10 | [1295. Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Arrays |
-| 11 | [1365. How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Comparisons |
-| 12 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Array Indexing |
-| 13 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array Manipulation |
-| 14 | [1773. Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | Easy | Conditions |
-| 15 | [1299. Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | Reverse Traversal |
-| 16 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sets |
-| 17 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | Prefix Sum |
-| 18 | [896. Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Comparisons |
-| 19 | [414. Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Sorting |
-| 20 | [1464. Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Sorting and Optimization |
-| 21 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array Traversal, Counting |
-| 22 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers, In-Place Modification |
-| 23 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers, Sorted Arrays |
-| 24 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers, Array Modification |
-| 25 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays, Sorting |
-| 26 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String Reversal |
-| 27 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | String Filtering, Palindrome Checking |
-| 28 | [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String Splitting, Reversal |
-| 29 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Strings, Counting, Optimization |
-| 30 | [1528. Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | Array Indexing, String Rearrangement |
+Each problem links to its LeetCode statement and its solution folder in this repository.
+
+| # | LeetCode Problem | Difficulty | Concept | Solution |
+|---:|---|---|---|---|
+| 1 | [1480. Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Prefix Sum | [View](./LeetCode%20-%201480/) |
+| 2 | [1672. Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | 2D Arrays | [View](./LeetCode-1672/) |
+| 3 | [2011. Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | Easy | Simulation | [View](./LeetCode-2011/) |
+| 4 | [412. Fizz Buzz](https://leetcode.com/problems/fizz-buzz/) | Easy | Conditions | [View](./LeetCode-412/) |
+| 5 | [1342. Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Loops | [View](./LeetCode-1432/) |
+| 6 | [1323. Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/) | Easy | Digit Manipulation | [View](./LeetCode-1323/) |
+| 7 | [9. Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | Math | [View](./LeetCode-9/) |
+| 8 | [1431. Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Arrays | [View](./Leetcode-1431/) |
+| 9 | [1512. Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | Nested Loops | [View](./LeetCode-1512/) |
+| 10 | [1295. Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Arrays | [View](./LeetCode-1295/) |
+| 11 | [1365. How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | Comparisons | [View](./LeetCode-1365/) |
+| 12 | [1920. Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | Array Indexing | [View](./LeetCode-1920/) |
+| 13 | [1470. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Array Manipulation | [View](./LeetCode-1470/) |
+| 14 | [1773. Count Items Matching a Rule](https://leetcode.com/problems/count-items-matching-a-rule/) | Easy | Conditions | [View](./LeetCode-1773/) |
+| 15 | [1299. Replace Elements with Greatest Element on Right Side](https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/) | Easy | Reverse Traversal | [View](./LeetCode-1299/) |
+| 16 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Sets | [View](./LeetCode-219/) |
+| 17 | [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | Prefix Sum | [View](./LeetCode-1732/) |
+| 18 | [896. Monotonic Array](https://leetcode.com/problems/monotonic-array/) | Easy | Comparisons | [View](./LeetCode-896/) |
+| 19 | [414. Third Maximum Number](https://leetcode.com/problems/third-maximum-number/) | Easy | Sorting | [View](./LeetCode-414/) |
+| 20 | [1464. Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | Sorting and Optimization | [View](./LeetCode-1464/) |
+| 21 | [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | Array Traversal, Counting | [View](./LeetCode-485/) |
+| 22 | [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Two Pointers, In-Place Modification | [View](./LeetCode-283/) |
+| 23 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Two Pointers, Sorted Arrays | [View](./LeetCode-26/) |
+| 24 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Two Pointers, Array Modification | [View](./LeetCode-27/) |
+| 25 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays, Sorting | [View](./LeetCode-88/) |
+| 26 | [344. Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | Two Pointers, String Reversal | [View](./LeetCode-344/) |
+| 27 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | String Filtering, Palindrome Checking | [View](./LeetCode-125/) |
+| 28 | [557. Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | String Splitting, Reversal | [View](./LeetCode-557/) |
+| 29 | [2114. Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/) | Easy | Strings, Counting, Optimization | [View](./LeetCode-2114/) |
+| 30 | [1528. Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | Array Indexing, String Rearrangement | [View](./LeetCode-1528/) |
+| 31 | [1929. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | Array Construction | [View](./LeetCode-1929/) |
+| 32 | [1108. Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | Character Replacement | [View](./LeetCode-1108/) |
+| 33 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Index-Based Merging | [View](./LeetCode-1768/) |
+| 34 | [747. Largest Number At Least Twice of Others](https://leetcode.com/problems/largest-number-at-least-twice-of-others/) | Easy | Maximum and Index Tracking | [View](./LeetCode-747/) |
+| 35 | [2239. Find Closest Number to Zero](https://leetcode.com/problems/find-closest-number-to-zero/) | Easy | Absolute Distance, Tie-Breaking | [View](./LeetCode-2239/) |
+| 36 | [1913. Maximum Product Difference Between Two Pairs](https://leetcode.com/problems/maximum-product-difference-between-two-pairs/) | Easy | Extreme Value Selection | [View](./LeetCode-1913/) |
+| 37 | [2016. Maximum Difference Between Increasing Elements](https://leetcode.com/problems/maximum-difference-between-increasing-elements/) | Easy | Running Minimum | [View](./LeetCode-2016/) |
+| 38 | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Running Minimum, Maximum Profit | [View](./LeetCode-121/) |
+| 39 | [1848. Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | Easy | Conditional Minimum Tracking | [View](./LeetCode-1848/) |
+| 40 | [2099. Find Subsequence of Length K With the Largest Sum](https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/) | Easy | Sorting, Frequency Counting | [View](./LeetCode-2099/) |
+| 41 | [2974. Minimum Number Game](https://leetcode.com/problems/minimum-number-game/) | Easy | Sorting, Adjacent Pair Swapping | [View](./LeetCode-2974/) |
+
+---
+
+## 📈 Algorithm Optimization Highlights
+
+I explore how straightforward solutions can be improved by eliminating unnecessary operations or choosing more suitable data structures.
+
+| Problem | Initial Approach | Improved Approach |
+|---|---|---|
+| [#747 — Dominant Index](./LeetCode-747/) | O(n log n) Sorting | O(n) Value Tracking |
+| [#121 — Best Time to Buy and Sell Stock](./LeetCode-121/) | O(n²) Brute Force | O(n) Running Minimum |
+| [#2099 — Largest Sum Subsequence](./LeetCode-2099/) | O(n²) List-Based Reconstruction | O(n log n) Sorting and Hashing |
+
+*The dictionary-based complexity assumes average constant-time dictionary operations.*
+
+Key optimization concepts include replacing repeated searches with running values, reducing nested loops, avoiding unnecessary sorting, using efficient membership lookups, reducing extra memory, and simplifying simulations into direct transformations.
+
+---
+
+## 🏅 Selected Submission Highlights
+
+| Problem | Test Cases Passed | Runtime | Runtime Beats | Memory |
+|---|---:|---:|---:|---:|
+| #747 — Dominant Index | 231/231 | 0 ms | 100.00% | 19.11 MB |
+| #121 — Best Time to Buy and Sell Stock | 213/213 | 42 ms | 68.11% | 28.62 MB |
+| #1848 — Minimum Distance to Target | 72/72 | 0 ms | 100.00% | 19.06 MB |
+| #2099 — Largest Sum Subsequence | 49/49 | 2 ms | 87.09% | 19.18 MB |
+| #2974 — Minimum Number Game | 804/804 | 1 ms | 79.01% | 19.16 MB |
+
+These are recorded submission results. Runtime and memory percentiles may vary between executions. Correctness and theoretical complexity remain the primary measures of algorithmic efficiency.
 
 ---
 
 ## 🧠 My Problem-Solving Approach
 
-I follow a structured process while solving LeetCode problems.
-
 **1. Understand the Problem**
 
-Read the problem statement, identify the input and expected output, and analyze examples.
+Read the statement, identify inputs, outputs, and constraints, and work through examples.
 
 **2. Develop the Logic**
 
-Try to identify a solution independently before looking for optimizations.
+Solve small examples manually and identify a generalizable pattern.
 
-**3. Implement in Python**
+**3. Design an Algorithm**
 
-Translate my reasoning into code using appropriate loops, conditions, variables, and data structures.
+Break the reasoning into steps, identify required variables and choose suitable data structures.
 
-**4. Debug and Test**
+**4. Implement in Python**
 
-Dry-run the algorithm, examine test cases, identify logical mistakes, and correct the implementation.
+Translate the algorithm into executable code.
 
-**5. Analyze Complexity**
+**5. Debug and Test**
 
-Evaluate the time and auxiliary space complexity of the solution.
+Dry-run the implementation, test edge cases, and correct logical mistakes and boundary conditions.
 
-**6. Optimize When Possible**
+**6. Analyze Complexity**
+
+Evaluate time and auxiliary space requirements, including built-in operations.
+
+**7. Optimize When Possible**
 
 Explore more efficient approaches and understand why they improve performance.
 
-**7. Document the Learning**
+**8. Document the Learning**
 
-Maintain a README for each problem, recording the solution, reasoning, mistakes, complexity, and lessons learned.
+Record solutions, dry runs, complexity, mistakes, optimizations, and lessons learned.
+
+**9. Review and Reinforce**
+
+Revisit previously learned patterns and solve unfamiliar variations to strengthen long-term understanding.
 
 ---
 
@@ -203,59 +295,49 @@ Each LeetCode problem is organized in its own folder.
 ```text
 Problem-Solving/
 │
-├── README.md
+├── readme.md
 │
-├── LeetCode-1480/
+├── LeetCode - 1480/
+│   ├── Solution.py
+│   └── Readme.md
+│
+├── LeetCode-747/
 │   ├── solution.py
-│   └── README.md
+│   └── readme.md
 │
-├── LeetCode-1672/
+├── LeetCode-121/
 │   ├── solution.py
-│   └── README.md
+│   └── readme.md
 │
-├── LeetCode-1299/
+├── LeetCode-1848/
 │   ├── solution.py
-│   └── README.md
+│   └── readme.md
 │
-├── LeetCode-1464/
+├── LeetCode-2099/
 │   ├── solution.py
-│   └── README.md
+│   └── readme.md
 │
-├── LeetCode-283/
+├── LeetCode-2974/
 │   ├── solution.py
-│   └── README.md
+│   └── readme.md
 │
-├── LeetCode-344/
-│   ├── solution.py
-│   └── README.md
-│
-├── LeetCode-125/
-│   ├── solution.py
-│   └── README.md
-│
-├── LeetCode-2114/
-│   ├── solution.py
-│   └── README.md
-│
-├── LeetCode-1528/
-│   ├── solution.py
-│   └── README.md
-│
-└── ...
+└── Other LeetCode problem folders...
 ```
-
-*Folder names and filenames in the actual repository may vary.*
 
 ### What Each Problem Folder Contains
 
 - Python solution
-- Problem explanation
+- Problem description and examples
 - Approach and algorithm
-- Step-by-step dry run
-- Time and space complexity
-- Debugging notes and mistakes
-- Optimization details, where applicable
-- Key learning outcomes
+- Step-by-step explanation and dry runs
+- Edge-case analysis
+- Time and auxiliary space complexity
+- Debugging notes and implementation challenges
+- Optimized approaches, where applicable
+- Recorded submission results, where available
+- Key learning outcomes and reflections
+
+This structure makes the repository useful as both a solution archive and a revision resource. Folder names and filename capitalization may vary.
 
 ---
 
@@ -266,8 +348,9 @@ Problem-Solving/
 | First 10 Problems | ✅ Completed |
 | First 20 Problems | ✅ Completed |
 | First 30 Problems | ✅ Completed |
-| 50 Problems | ⏳ Upcoming |
-| 100 Problems | ⏳ Future Goal |
+| First 40 Problems | ✅ Completed |
+| 50 Problems | 🔄 In Progress (41/50) |
+| 100 Problems | ⏳ Upcoming |
 | First Medium Problem | ⏳ Upcoming |
 | Strong Foundation in DSA | 🔄 In Progress |
 
@@ -275,31 +358,44 @@ Problem-Solving/
 
 ## 🎯 Future Goals
 
-- [x] Solve my first 10 LeetCode problems
-- [x] Reach 20 solved problems
-- [x] Reach 30 solved problems
-- [ ] Strengthen array problem-solving fundamentals
-- [ ] Improve independent algorithm implementation
-- [ ] Become more confident with time and space complexity
-- [ ] Learn common problem-solving patterns
-- [ ] Build confidence with two-pointer techniques
-- [ ] Strengthen string manipulation skills
-- [ ] Begin solving Medium-level problems
-- [ ] Reach 50 LeetCode problems
-- [ ] Build a strong foundation for coding interviews
+- [x] Build foundational Python programming skills.
+- [x] Reach 10, 20, 30, and 40 solved problems.
+- [x] Practice array traversal and manipulation.
+- [x] Explore two-pointer techniques.
+- [x] Optimize quadratic algorithms to linear time.
+- [x] Practice dictionary-based frequency counting.
+- [ ] Reach 50 solved problems.
+- [ ] Strengthen independent algorithm design and implementation.
+- [ ] Improve edge-case reasoning and complexity analysis.
+- [ ] Develop confidence in unfamiliar array problems.
+- [ ] Complete foundational array patterns.
+- [ ] Progress to Medium-level array problems.
+- [ ] Practice advanced and mixed-pattern array problems.
+- [ ] Build strong foundations across major DSA topics.
+- [ ] Prepare for technical coding interviews.
 
 ---
 
-## 💻 Technologies
+## 💻 Technologies and Tools
 
-**Primary Language:** Python
-
-**Tools and Platforms:** LeetCode, Git, GitHub, VS Code
+| Technology | Purpose |
+|---|---|
+| Python 3 | Algorithm implementation |
+| LeetCode | Problem-solving practice and validation |
+| Git | Version control |
+| GitHub | Solution documentation and progress tracking |
+| Visual Studio Code | Development and debugging |
+| Markdown | Technical documentation |
 
 ---
 
-## 🔗 Connect
+## 🔗 Connect With Me
 
+- **Name:** Rohith M
+- **Education:** Computer Science and Engineering
+- **Institution:** KGISL Institute of Technology
+- **Expected Graduation:** 2029
+- **Interests:** Cybersecurity, Artificial Intelligence, Programming and Problem Solving
 - **GitHub:** [rohithh-exe](https://github.com/rohithh-exe)
 - **Repository:** [Problem-Solving](https://github.com/rohithh-exe/Problem-Solving)
 - **LeetCode:** [Rohith M](https://leetcode.com/u/rABcipfs92/)
@@ -308,10 +404,14 @@ Problem-Solving/
 
 ## 📌 Final Note
 
-This repository represents my continuous journey toward becoming a better problem solver.
+This repository represents my continuous effort to become a stronger programmer and problem solver.
 
-Some solutions are developed independently, while others involve learning new techniques, debugging with guidance, and exploring optimizations.
+Every problem provides an opportunity to improve logical thinking, discover patterns, correct mistakes, and develop more efficient solutions. The objective is not simply to collect accepted submissions, but to build knowledge that can be applied to unfamiliar challenges.
 
-I believe documenting both successful approaches and mistakes is an important part of improving my programming skills.
+**Consistency over shortcuts. Understanding over memorization. Mastery over problem count.**
 
-**Consistency over shortcuts. Understanding over memorization. Progress over perfection.**
+---
+
+**41 Problems Solved — The Journey Continues.**
+
+*Last updated: December 8, 2026.*
