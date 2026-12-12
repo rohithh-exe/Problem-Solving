@@ -20,22 +20,30 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 
 | Metric | Current Statistics |
 |---|---|
-| 🧩 Problems Solved | **41** |
+| 🧩 Problems Solved | **50** |
 | 🐍 Primary Language | Python 3 |
 | 📚 Current Major Topic | Arrays |
-| 🎯 Current Subtopic | Maximum and Minimum Tracking |
+| 🎯 Current Subtopic | Maximum and Minimum Tracking; Frequency Counting Practice |
 | 🟢 Current Difficulty | Easy |
 | Learning Approach | Topic-wise and pattern-based |
-| Last Updated | December 8, 2026 |
+| Last Updated | December 13, 2026 |
 
 ### Difficulty Distribution
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 41 |
+| 🟢 Easy | 50 |
 | 🟡 Medium | 0 |
 | 🔴 Hard | 0 |
-| **Total** | **41** |
+| **Total** | **50** |
+
+[View my LeetCode profile](https://leetcode.com/u/rABcipfs92/)
+
+
+![LeetCode profile — 50 problems solved](./screenshot/profile.png)
+
+
+*50 problems solved as of December 13, 2026.*
 
 ### Topics Practiced
 
@@ -46,13 +54,13 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 | Concept | Representative Problems |
 |---|---|
 | Array Traversal and Construction | 1480, 1920, 1470, 1929, 485 |
-| Maximum and Minimum Tracking | 1431, 1299, 414, 1464, 747, 2239, 1913, 2016, 121, 1848, 2099, 2974 |
+| Maximum and Minimum Tracking | 1431, 1299, 414, 1464, 747, 2239, 1913, 2016, 121, 1848, 2099, 2974, 2733, 2148, 2706, 2441, 628 |
 | Strings | 2011, 1773, 344, 125, 557, 2114, 1528, 1108, 1768 |
 | Two Pointers | 283, 26, 27, 88, 344, 125 |
-| Math and Digit Manipulation | 412, 1342, 1323, 9, 1295 |
-| Sorting and Selection | 1365, 414, 1464, 88, 747, 1913, 2099, 2974 |
+| Math and Digit Manipulation | 412, 1342, 1323, 9, 1295, 1822 |
+| Sorting and Selection | 1365, 414, 1464, 88, 747, 1913, 2099, 2974, 2706, 628 |
 | Prefix Sum | 1480, 1732 |
-| Counting and Hashing | 1512, 1365, 217, 2099 |
+| Counting and Hashing | 1512, 1365, 217, 2099, 2441, 2529, 1460, 1748 |
 | Matrix and 2D Arrays | 1672 |
 | Simulation | 2011, 2974 |
 
@@ -84,13 +92,16 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 - Key-value pairs, membership checking, and frequency counting
 - Increasing and decreasing occurrence counts
 - Average constant-time lookups and short-circuit evaluation
-- Set-based duplicate detection
+- Set-based duplicate detection and counterpart lookup
+- Comparing element frequencies using `collections.Counter`
+- Manual dictionary frequency counting and summing unique elements
 
 **Algorithmic Techniques**
 
 - Brute force, sorting, two pointers, and prefix sums
 - Running minimum and maximum, frequency-based reconstruction, and simulation
-- Early termination and mathematical digit manipulation
+- Early termination, mathematical digit manipulation, and sign determination using parity
+- Tracking the three largest and two smallest elements with sentinel initialization
 
 **Complexity Analysis**
 
@@ -123,7 +134,7 @@ Major Topic
 | Array Manipulation and Rearrangement | Practiced |
 | Searching and Index-Based Reasoning | Practiced |
 | Sorting and Order-Based Reasoning | Practiced |
-| Frequency Counting and Hashing | Fundamentals Practiced |
+| Frequency Counting and Hashing | 🔄 Reinforcing Fundamentals |
 | Two Pointers | Fundamentals Practiced |
 | Prefix and Suffix Calculations | Fundamentals Practiced |
 | Subarrays | Planned |
@@ -161,7 +172,9 @@ Major Topic
 - Handling conditional distances, ties, duplicate elements, and edge cases.
 - Selecting multiple maximum elements while preserving relative order.
 - Replacing unnecessary sorting with linear traversal where appropriate.
-- Using dictionaries to optimize repeated membership operations.
+- Using hash sets to optimize repeated membership operations and dictionaries to count frequencies.
+- Distinguishing Python in-place sorting from constant auxiliary space.
+- Recognizing binary search optimization opportunities in sorted arrays (implementation planned).
 - Improving independent algorithm design, implementation, and debugging.
 
 Supporting concepts are introduced when needed while maintaining focus on the current subtopic.
@@ -215,6 +228,15 @@ Each problem links to its LeetCode statement and its solution folder in this rep
 | 39 | [1848. Minimum Distance to the Target Element](https://leetcode.com/problems/minimum-distance-to-the-target-element/) | Easy | Conditional Minimum Tracking | [View](./LeetCode-1848/) |
 | 40 | [2099. Find Subsequence of Length K With the Largest Sum](https://leetcode.com/problems/find-subsequence-of-length-k-with-the-largest-sum/) | Easy | Sorting, Frequency Counting | [View](./LeetCode-2099/) |
 | 41 | [2974. Minimum Number Game](https://leetcode.com/problems/minimum-number-game/) | Easy | Sorting, Adjacent Pair Swapping | [View](./LeetCode-2974/) |
+| 42 | [2733. Neither Minimum nor Maximum](https://leetcode.com/problems/neither-minimum-nor-maximum/) | Easy | Extreme Value Tracking | [View](./LeetCode-2733/) |
+| 43 | [2148. Count Elements With Strictly Smaller and Greater Elements](https://leetcode.com/problems/count-elements-with-strictly-smaller-and-greater-elements/) | Easy | Minimum and Maximum, Counting | [View](./LeetCode-2148/) |
+| 44 | [2706. Buy Two Chocolates](https://leetcode.com/problems/buy-two-chocolates/) | Easy | Two Minimum Values | [View](./LeetCode-2706/) |
+| 45 | [2441. Largest Positive Integer That Exists With Its Negative](https://leetcode.com/problems/largest-positive-integer-that-exists-with-its-negative/) | Easy | Hash Set, Maximum Tracking | [View](./LeetCode-2441/) |
+| 46 | [2529. Maximum Count of Positive Integer and Negative Integer](https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/) | Easy | Linear Counting | [View](./LeetCode-2529/) |
+| 47 | [628. Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/) | Easy | Sorting, Five-Value Tracking | [View](./LeetCode-628/) |
+| 48 | [1460. Make Two Arrays Equal by Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/) | Easy | Counter, Frequency Comparison | [View](./LeetCode-1460/) |
+| 49 | [1822. Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Easy | Parity, Early Termination | [View](./LeetCode-1822/) |
+| 50 | [1748. Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | Dictionary Frequency Counting | [View](./LeetCode-1748/) |
 
 ---
 
@@ -227,8 +249,13 @@ I explore how straightforward solutions can be improved by eliminating unnecessa
 | [#747 — Dominant Index](./LeetCode-747/) | O(n log n) Sorting | O(n) Value Tracking |
 | [#121 — Best Time to Buy and Sell Stock](./LeetCode-121/) | O(n²) Brute Force | O(n) Running Minimum |
 | [#2099 — Largest Sum Subsequence](./LeetCode-2099/) | O(n²) List-Based Reconstruction | O(n log n) Sorting and Hashing |
+| [#2733 — Neither Minimum nor Maximum](./LeetCode-2733/) | O(n) Extreme Tracking | O(1) Selection from Three Distinct Elements |
+| [#2706 — Buy Two Chocolates](./LeetCode-2706/) | O(n log n) Sorting | O(n) Two-Minimum Tracking |
+| [#2441 — Largest Positive Integer With Its Negative](./LeetCode-2441/) | O(n²) List Membership | O(n) Average Hash Set Lookup |
+| [#628 — Maximum Product of Three Numbers](./LeetCode-628/) | O(n log n) Sorting | O(n) Five-Value Tracking |
+| [#1822 — Sign of the Product of an Array](./LeetCode-1822/) | Direct Multiplication | O(n) Sign Counting, O(1) Best Case |
 
-*The dictionary-based complexity assumes average constant-time dictionary operations.*
+*Hash-based complexities assume average constant-time membership and dictionary operations.*
 
 Key optimization concepts include replacing repeated searches with running values, reducing nested loops, avoiding unnecessary sorting, using efficient membership lookups, reducing extra memory, and simplifying simulations into direct transformations.
 
@@ -243,6 +270,13 @@ Key optimization concepts include replacing repeated searches with running value
 | #1848 — Minimum Distance to Target | 72/72 | 0 ms | 100.00% | 19.06 MB |
 | #2099 — Largest Sum Subsequence | 49/49 | 2 ms | 87.09% | 19.18 MB |
 | #2974 — Minimum Number Game | 804/804 | 1 ms | 79.01% | 19.16 MB |
+| #2706 — Buy Two Chocolates | 2003/2003 | 2 ms | 68.83% | 19.06 MB |
+| #2441 — Largest Positive Integer With Its Negative | 339/339 | 7 ms | 56.27% | 19.14 MB |
+| #2529 — Maximum Count | 170/170 | 4 ms | 11.55% | 19.32 MB |
+| #628 — Maximum Product of Three Numbers | 98/98 | 8 ms | 89.60% | 20.43 MB |
+| #1460 — Make Two Arrays Equal | 109/109 | 4 ms | 30.40% | 19.44 MB |
+| #1822 — Sign of the Product of an Array | 76/76 | 0 ms | 100.00% | 19.15 MB |
+| #1748 — Sum of Unique Elements | 73/73 | 0 ms | 100.00% | 19.22 MB |
 
 These are recorded submission results. Runtime and memory percentiles may vary between executions. Correctness and theoretical complexity remain the primary measures of algorithmic efficiency.
 
@@ -297,6 +331,9 @@ Problem-Solving/
 │
 ├── readme.md
 │
+├── screenshot/
+│   └── profile.png  (to be added)
+│
 ├── LeetCode - 1480/
 │   ├── Solution.py
 │   └── Readme.md
@@ -318,6 +355,10 @@ Problem-Solving/
 │   └── readme.md
 │
 ├── LeetCode-2974/
+│   ├── solution.py
+│   └── readme.md
+│
+├── LeetCode-1748/
 │   ├── solution.py
 │   └── readme.md
 │
@@ -349,7 +390,7 @@ This structure makes the repository useful as both a solution archive and a revi
 | First 20 Problems | ✅ Completed |
 | First 30 Problems | ✅ Completed |
 | First 40 Problems | ✅ Completed |
-| 50 Problems | 🔄 In Progress (41/50) |
+| First 50 Problems | ✅ Completed |
 | 100 Problems | ⏳ Upcoming |
 | First Medium Problem | ⏳ Upcoming |
 | Strong Foundation in DSA | 🔄 In Progress |
@@ -359,12 +400,12 @@ This structure makes the repository useful as both a solution archive and a revi
 ## 🎯 Future Goals
 
 - [x] Build foundational Python programming skills.
-- [x] Reach 10, 20, 30, and 40 solved problems.
+- [x] Reach 10, 20, 30, 40, and 50 solved problems.
 - [x] Practice array traversal and manipulation.
 - [x] Explore two-pointer techniques.
 - [x] Optimize quadratic algorithms to linear time.
 - [x] Practice dictionary-based frequency counting.
-- [ ] Reach 50 solved problems.
+- [ ] Reach 100 solved problems.
 - [ ] Strengthen independent algorithm design and implementation.
 - [ ] Improve edge-case reasoning and complexity analysis.
 - [ ] Develop confidence in unfamiliar array problems.
@@ -412,6 +453,6 @@ Every problem provides an opportunity to improve logical thinking, discover patt
 
 ---
 
-**41 Problems Solved — The Journey Continues.**
+**50 Problems Solved — The Journey Continues.**
 
-*Last updated: December 8, 2026.*
+*Last updated: December 13, 2026.*
