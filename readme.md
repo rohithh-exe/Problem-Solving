@@ -20,34 +20,34 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 
 | Metric | Current Statistics |
 |---|---|
-| 🧩 Problems Solved | **50** |
+| 🧩 Problems Solved | **60** |
 | 🐍 Primary Language | Python 3 |
 | 📚 Current Major Topic | Arrays |
-| 🎯 Current Subtopic | Maximum and Minimum Tracking; Frequency Counting Practice |
-| 🟢 Current Difficulty | Easy |
+| 🎯 Current Subtopic | Array Manipulation, In-Place Partitioning and Two Pointers |
+| Current Difficulty | Easy and Medium |
 | Learning Approach | Topic-wise and pattern-based |
-| Last Updated | December 13, 2026 |
+| Last Updated | December 16, 2026 |
 
 ### Difficulty Distribution
 
 | Difficulty | Solved |
 |---|---:|
-| 🟢 Easy | 50 |
-| 🟡 Medium | 0 |
+| 🟢 Easy | 55 |
+| 🟡 Medium | 5 |
 | 🔴 Hard | 0 |
-| **Total** | **50** |
+| **Total** | **60** |
 
 [View my LeetCode profile](https://leetcode.com/u/rABcipfs92/)
 
 
-![LeetCode profile — 50 problems solved](./screenshot/profile.png)
+![LeetCode profile — 60 problems solved](./screenshot/profile.png)
 
 
-*50 problems solved as of December 13, 2026.*
+*60 problems solved as of December 16, 2026.*
 
 ### Topics Practiced
 
-`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Hash Table` · `Two Pointers` · `Value Tracking`
+`Array` · `String` · `Math` · `Sorting` · `Simulation` · `Prefix Sum` · `Matrix` · `Counting` · `Hash Table` · `Two Pointers` · `Value Tracking` · `Bucket Sort` · `Partitioning` · `Dutch National Flag`
 
 ### 📚 Topic-Wise Progress
 
@@ -55,12 +55,14 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 |---|---|
 | Array Traversal and Construction | 1480, 1920, 1470, 1929, 485 |
 | Maximum and Minimum Tracking | 1431, 1299, 414, 1464, 747, 2239, 1913, 2016, 121, 1848, 2099, 2974, 2733, 2148, 2706, 2441, 628 |
-| Strings | 2011, 1773, 344, 125, 557, 2114, 1528, 1108, 1768 |
-| Two Pointers | 283, 26, 27, 88, 344, 125 |
+| Strings | 2011, 1773, 344, 125, 557, 2114, 1528, 1108, 1768, 242, 451, 387 |
+| Two Pointers | 283, 26, 27, 88, 344, 125, 922, 75, 905 |
+| Array Rearrangement and Partitioning | 1470, 283, 2149, 2161, 922, 75, 905 |
+| Bucket Sort | 347, 451 |
 | Math and Digit Manipulation | 412, 1342, 1323, 9, 1295, 1822 |
 | Sorting and Selection | 1365, 414, 1464, 88, 747, 1913, 2099, 2974, 2706, 628 |
 | Prefix Sum | 1480, 1732 |
-| Counting and Hashing | 1512, 1365, 217, 2099, 2441, 2529, 1460, 1748 |
+| Counting and Hashing | 1512, 1365, 217, 2099, 2441, 2529, 1460, 1748, 1207, 347, 242, 451, 387 |
 | Matrix and 2D Arrays | 1672 |
 | Simulation | 2011, 2974 |
 
@@ -80,6 +82,8 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 - Maximum and minimum tracking, running values, and conditional updates
 - Counting occurrences, searching, and in-place modification
 - Preserving original order, adjacent pair swapping, and duplicate handling
+- Stable partitioning, alternating placement, and list concatenation
+- In-place two-way and three-way partitioning, index parity, and pointer boundaries
 
 **Strings**
 
@@ -95,6 +99,8 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 - Set-based duplicate detection and counterpart lookup
 - Comparing element frequencies using `collections.Counter`
 - Manual dictionary frequency counting and summing unique elements
+- Unique occurrence counts, anagram validation, and insertion-order traversal
+- Sorting dictionary items by frequency using lambda expressions
 
 **Algorithmic Techniques**
 
@@ -102,12 +108,17 @@ My goal is to understand unfamiliar problems, design algorithms independently, a
 - Running minimum and maximum, frequency-based reconstruction, and simulation
 - Early termination, mathematical digit manipulation, and sign determination using parity
 - Tracking the three largest and two smallest elements with sentinel initialization
+- Frequency-based buckets, reverse traversal, and character repetition
+- Dutch National Flag algorithm, dynamic loop boundaries, and conditional pointer movement
+- Maintaining loop invariants and distinguishing classified from unprocessed regions
 
 **Complexity Analysis**
 
 - O(1), O(log n), O(n), O(n log n), and O(n²)
 - Time and auxiliary space analysis
 - Consecutive versus nested loops and the cost of Python built-in operations
+- Fixed-alphabet space bounds, time–space trade-offs, and total pointer movement
+- Asymptotic complexity versus measured runtime and memory performance
 
 ---
 
@@ -130,12 +141,14 @@ Major Topic
 |---|---|
 | Array Traversal and Indexing | Practiced |
 | Counting and Accumulation | Practiced |
-| Maximum and Minimum Tracking | 🔄 Current Focus |
-| Array Manipulation and Rearrangement | Practiced |
+| Maximum and Minimum Tracking | Practiced; revision ongoing |
+| Array Manipulation and Rearrangement | 🔄 Current Focus — Easy and Medium |
+| Stable Partitioning and In-Place Rearrangement | 🔄 Current Focus |
 | Searching and Index-Based Reasoning | Practiced |
 | Sorting and Order-Based Reasoning | Practiced |
-| Frequency Counting and Hashing | 🔄 Reinforcing Fundamentals |
-| Two Pointers | Fundamentals Practiced |
+| Frequency Counting and Hashing | Fundamentals and Medium applications practiced |
+| Bucket Sort | Fundamentals practiced; independent revision ongoing |
+| Two Pointers | 🔄 In-place partitioning practiced; revision ongoing |
 | Prefix and Suffix Calculations | Fundamentals Practiced |
 | Subarrays | Planned |
 | Sliding Window | Planned |
@@ -165,7 +178,21 @@ Major Topic
 | Dynamic Programming | Planned |
 | Advanced Data Structures | Future Learning |
 
-### Current Focus — Maximum and Minimum Tracking
+### Current Focus — Array Manipulation and In-Place Partitioning
+
+- Separating elements according to sign, parity, or a given pivot.
+- Preserving relative order when required and alternating elements from different groups.
+- Combining arrays using sequential traversal and list concatenation.
+- Using independent pointers to identify and swap misplaced elements.
+- Maintaining two-way and three-way partition boundaries within the original array.
+- Applying the Dutch National Flag algorithm with a shrinking unprocessed region.
+- Understanding when to advance a pointer and when to recheck a newly swapped element.
+- Reducing auxiliary space from O(n) to O(1) while maintaining linear time where possible.
+- Revisiting guided techniques and applying them independently to unfamiliar problems.
+
+I continue to reinforce earlier maximum/minimum tracking and frequency-counting patterns while focusing on core arrays. Acceptance is a checkpoint, not a substitute for independent understanding.
+
+### Previously Practiced — Maximum and Minimum Tracking
 
 - Tracking extreme values during traversal and maintaining their original positions.
 - Finding maximum differences and calculating running minimums and maximums.
@@ -177,7 +204,7 @@ Major Topic
 - Recognizing binary search optimization opportunities in sorted arrays (implementation planned).
 - Improving independent algorithm design, implementation, and debugging.
 
-Supporting concepts are introduced when needed while maintaining focus on the current subtopic.
+These patterns remain part of my ongoing revision.
 
 ---
 
@@ -237,6 +264,16 @@ Each problem links to its LeetCode statement and its solution folder in this rep
 | 48 | [1460. Make Two Arrays Equal by Reversing Subarrays](https://leetcode.com/problems/make-two-arrays-equal-by-reversing-subarrays/) | Easy | Counter, Frequency Comparison | [View](./LeetCode-1460/) |
 | 49 | [1822. Sign of the Product of an Array](https://leetcode.com/problems/sign-of-the-product-of-an-array/) | Easy | Parity, Early Termination | [View](./LeetCode-1822/) |
 | 50 | [1748. Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | Dictionary Frequency Counting | [View](./LeetCode-1748/) |
+| 51 | [1207. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Dictionary, Set | [View](./LeetCode-1207/) |
+| 52 | [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | Frequency Counting, Bucket Sort | [View](./LeetCode-347/) |
+| 53 | [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | Character Frequency Comparison | [View](./LeetCode-242/) |
+| 54 | [451. Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | Medium | Bucket Sort, String Reconstruction | [View](./LeetCode-451/) |
+| 55 | [387. First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | Frequency Counting, Insertion Order | [View](./LeetCode-387/) |
+| 56 | [2149. Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Medium | Stable Rearrangement | [View](./LeetCode-2149/) |
+| 57 | [2161. Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | Medium | Stable Three-Way Partitioning | [View](./LeetCode-2161/) |
+| 58 | [922. Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii/) | Easy | In-Place Two Pointers | [View](./LeetCode-922/) |
+| 59 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Dutch National Flag, Three Pointers | [View](./LeetCode-75/) |
+| 60 | [905. Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Easy | In-Place Two-Way Partitioning | [View](./LeetCode-905/) |
 
 ---
 
@@ -254,10 +291,14 @@ I explore how straightforward solutions can be improved by eliminating unnecessa
 | [#2441 — Largest Positive Integer With Its Negative](./LeetCode-2441/) | O(n²) List Membership | O(n) Average Hash Set Lookup |
 | [#628 — Maximum Product of Three Numbers](./LeetCode-628/) | O(n log n) Sorting | O(n) Five-Value Tracking |
 | [#1822 — Sign of the Product of an Array](./LeetCode-1822/) | Direct Multiplication | O(n) Sign Counting, O(1) Best Case |
+| [#347 — Top K Frequent Elements](./LeetCode-347/) | O(n log n) Worst-Case Sorting | O(n) Average-Time Frequency Buckets |
+| [#2161 — Partition Array According to Given Pivot](./LeetCode-2161/) | Manual Merging Loops | List Concatenation; O(n) Time Retained |
+| [#922 — Sort Array By Parity II](./LeetCode-922/) | O(n) Auxiliary Space | O(1) Auxiliary Space Using Two Pointers |
+| [#75 — Sort Colors](./LeetCode-75/) | Incomplete Three-Pointer Attempt | Correct Single-Pass Partitioning: O(n) Time, O(1) Space |
 
 *Hash-based complexities assume average constant-time membership and dictionary operations.*
 
-Key optimization concepts include replacing repeated searches with running values, reducing nested loops, avoiding unnecessary sorting, using efficient membership lookups, reducing extra memory, and simplifying simulations into direct transformations.
+Key optimization concepts include replacing repeated searches with running values, reducing nested loops, avoiding unnecessary sorting, using efficient membership lookups, reducing extra memory, and simplifying simulations into direct transformations. Recent practice also emphasizes stable partitioning, list concatenation, and in-place pointer-based rearrangement. I compare measured performance with theoretical complexity rather than assuming that one always predicts the other.
 
 ---
 
@@ -277,6 +318,16 @@ Key optimization concepts include replacing repeated searches with running value
 | #1460 — Make Two Arrays Equal | 109/109 | 4 ms | 30.40% | 19.44 MB |
 | #1822 — Sign of the Product of an Array | 76/76 | 0 ms | 100.00% | 19.15 MB |
 | #1748 — Sum of Unique Elements | 73/73 | 0 ms | 100.00% | 19.22 MB |
+| #1207 — Unique Number of Occurrences | 73/73 | 0 ms | 100.00% | 19.35 MB |
+| #347 — Top K Frequent Elements | 26/26 | 13 ms | 13.23% | 24.54 MB |
+| #242 — Valid Anagram | 56/56 | 13 ms | 50.19% | 19.42 MB |
+| #451 — Sort Characters By Frequency | 33/33 | 37 ms | 9.34% | 28.36 MB |
+| #387 — First Unique Character in a String | 107/107 | 47 ms | 84.43% | 19.28 MB |
+| #2149 — Rearrange Array Elements by Sign | 133/133 | 66 ms | 25.00% | 45.90 MB |
+| #2161 — Partition Array According to Given Pivot | 44/44 | 42 ms | 25.92% | 33.43 MB |
+| #922 — Sort Array By Parity II | 61/61 | 9 ms | 39.67% | 20.71 MB |
+| #75 — Sort Colors | 90/90 | 0 ms | 100.00% | 19.05 MB |
+| #905 — Sort Array By Parity | 286/286 | 2 ms | 61.64% | 19.66 MB |
 
 These are recorded submission results. Runtime and memory percentiles may vary between executions. Correctness and theoretical complexity remain the primary measures of algorithmic efficiency.
 
@@ -332,7 +383,7 @@ Problem-Solving/
 ├── readme.md
 │
 ├── screenshot/
-│   └── profile.png  (to be added)
+│   └── profile.png
 │
 ├── LeetCode - 1480/
 │   ├── Solution.py
@@ -359,6 +410,18 @@ Problem-Solving/
 │   └── readme.md
 │
 ├── LeetCode-1748/
+│   ├── solution.py
+│   └── readme.md
+│
+├── LeetCode-2161/
+│   ├── solution.py
+│   └── readme.md
+│
+├── LeetCode-75/
+│   ├── solution.py
+│   └── readme.md
+│
+├── LeetCode-905/
 │   ├── solution.py
 │   └── readme.md
 │
@@ -392,7 +455,10 @@ This structure makes the repository useful as both a solution archive and a revi
 | First 40 Problems | ✅ Completed |
 | First 50 Problems | ✅ Completed |
 | 100 Problems | ⏳ Upcoming |
-| First Medium Problem | ⏳ Upcoming |
+| First Medium Problem (#347) | ✅ Completed |
+| First Independently Solved Medium (#2161) | ✅ Completed |
+| Five Medium Problems | ✅ Completed |
+| Single-Pass In-Place Three-Way Partitioning (#75) | ✅ Completed |
 | Strong Foundation in DSA | 🔄 In Progress |
 
 ---
@@ -410,7 +476,10 @@ This structure makes the repository useful as both a solution archive and a revi
 - [ ] Improve edge-case reasoning and complexity analysis.
 - [ ] Develop confidence in unfamiliar array problems.
 - [ ] Complete foundational array patterns.
-- [ ] Progress to Medium-level array problems.
+- [x] Progress to Medium-level array problems.
+- [x] Practice stable and in-place partitioning.
+- [x] Implement the Dutch National Flag algorithm.
+- [ ] Reinforce in-place techniques through independent reattempts.
 - [ ] Practice advanced and mixed-pattern array problems.
 - [ ] Build strong foundations across major DSA topics.
 - [ ] Prepare for technical coding interviews.
@@ -453,6 +522,6 @@ Every problem provides an opportunity to improve logical thinking, discover patt
 
 ---
 
-**50 Problems Solved — The Journey Continues.**
+**60 Problems Solved — The Journey Continues.**
 
-*Last updated: December 13, 2026.*
+*Last updated: December 16, 2026.*
